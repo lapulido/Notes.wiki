@@ -22,7 +22,7 @@ Welcome to the Notes wiki!
 
 #### Objective
 [explain the goal of the app]
-The objective of this app 
+The objective of this app is to implement both the notes and reminders into a single app. I have also included the touch id lock in order to protect any information for the consumer, and a web browser in case they need to surf the web in the app. 
 
 #### Audience
 [who is this app targeting?]
@@ -38,7 +38,7 @@ The audience for this app is anyone who is
 
 #### Screens
 * [list the different screens used in the app]
-
+A main screen for the app's utilities. A second screen for adding any notes. A third for adding 
 #### External services
 * [list which APIs or external services will your app use?]
 
